@@ -1,0 +1,7 @@
+# personal recording notes and the superseded first version
+recording_script.md
+narration_en.md
+_backup_v1/
+__pycache__/
+.DS_Store
+.claude/

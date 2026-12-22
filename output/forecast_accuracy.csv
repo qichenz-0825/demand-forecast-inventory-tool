@@ -1,0 +1,13 @@
+sku,method_chosen,wape_validation_pct,wape_holdout_pct,wape_seasonal_naive_pct,bias_pct
+Deck Box 30 gal - Brown,holt_winters,14.1,14.8,34.1,-13.5
+Storage Bench 70 gal - Grey,smoothed_profile,16.1,12.0,26.5,-0.4
+Outdoor Cabinet Tall - Black,smoothed_profile,10.5,12.3,20.2,-1.1
+Patio Cooler 60 qt - White,holt_winters,7.5,11.3,33.5,-2.9
+Tool Rack Garage - Black,smoothed_profile,14.0,20.2,20.1,-19.5
+Planter Box Large - Anthracite,smoothed_profile,15.1,33.8,16.2,33.8
+Dog House XL - Beige,seasonal_naive,19.3,18.6,18.6,-13.6
+Folding Chair Set x4 - Taupe,smoothed_profile,10.0,13.7,25.6,13.2
+Hose Reel Cart - Green,holt_winters,13.4,9.9,12.6,6.0
+Storage Shed 4x6 - Grey,holt_winters,16.1,23.7,16.2,23.7
+Chaise Lounge - White,holt_winters,8.8,14.5,26.2,9.9
+Recycling Bin Duo - Black,holt_winters,14.6,15.8,26.6,-9.8
